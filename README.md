@@ -1,9 +1,12 @@
-- 👋 Hi, I’m @MMustafa01
-- 👀 I’m interested in Artificial Intelligence, Machine Learning, Deep learning, Evolutionary Computing, Swarm Intelligence,  Reinforcement learning, and Robotics
-- 🌱 I’m currently a student in Habib Univeristy, batch of 2024. 
-- 📚 I'm currently learning about Natural Computing, from the book, "from the book: _Fundementals of Natural Computing"_ 
-- 💞️ I’m looking to collaborate on any introductory project related to the topics of interest
-- 📫 How to reach me:  sm06554@st.habib.edu.pk || syed.mustafa230501@gmail.com
+🤖 Emerging Robotics Researcher | 🎓 Life-long Student
+
+🔭 Interests: World Action Modles, Geometric Foundation Models, Point Cloud Registration, 4D Scene Understanding, Spatial AI
+
+🌱 I’m currently studying M.Sc. Mobile Robotics at the University of Bonn
+
+🤝 Let's collaborate if your interests match!
+
+📧 [LinkedIn](https://www.linkedin.com/in/syed-mustafa-4835051b8/), [email](syed.mustafa230501@gmail.com), [uni-mail](s08smust@uni-bonn.de)
 
 <!---
 MMustafa01/MMustafa01 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
